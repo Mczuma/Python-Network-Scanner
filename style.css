@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: monospace;
+  background-color: #0d0d0d;
+  color: #00ff9f;
+  text-align: center;
+  padding-top: 100px;
+}
+
+h1 {
+  font-size: 2rem;
+  text-shadow: 0 0 10px #00ff9f;
+}
+
+p {
+  color: #aaffdd;
+}
